@@ -21,11 +21,11 @@
     "test:e2e": "jest --config ./test/jest-e2e.json"
   },
   "dependencies": {
-    "@apollo/gateway": "0.49.0",
+    "@apollo/gateway": "2.10.5",
     "@nestjs/apollo": "10.0.7",
-    "@nestjs/common": "8.4.1",
+    "@nestjs/common": "10.4.16",
     "@nestjs/config": "2.0.0",
-    "@nestjs/core": "8.4.1",
+    "@nestjs/core": "9.0.5",
     "@nestjs/graphql": "10.0.7",
     "@nestjs/jwt": "8.0.0",
     "@nestjs/passport": "8.2.1",
@@ -36,16 +36,16 @@
     "@types/dotenv": "8.2.0",
     "@types/multer-s3": "2.7.11",
     "apollo-server-express": "3.6.4",
-    "aws-sdk": "2.1095.0",
+    "aws-sdk": "2.1693.0",
     "bcryptjs": "2.4.3",
     "class-transformer": "0.5.1",
     "cookie-parser": "1.4.6",
     "dotenv": "16.0.0",
-    "graphql": "16.3.0",
+    "graphql": "16.8.1",
     "helmet": "5.0.2",
     "joi": "17.6.0",
     "multer-s3": "2.10.0",
-    "passport": "0.5.2",
+    "passport": "0.6.0",
     "passport-jwt": "4.0.0",
     "passport-local": "1.0.0",
     "pg": "8.7.3",
@@ -53,7 +53,7 @@
     "rimraf": "3.0.2",
     "rxjs": "7.5.5",
     "ts-morph": "14.0.0",
-    "typeorm": "0.2.41"
+    "typeorm": "0.3.26"
   },
   "devDependencies": {
     "@nestjs/cli": "8.2.3",
